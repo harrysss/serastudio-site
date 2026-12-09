@@ -14,6 +14,7 @@ h1 span{display:block;color:var(--accent)}
 .lead{font-size:clamp(1.1rem,2.2vw,1.35rem);color:var(--muted);max-width:30em;margin:0 0 28px}
 .btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none;min-height:48px;line-height:24px}
 .btn.primary{background:var(--accent);color:var(--stage)}.btn.store{background:var(--paper);color:var(--ink)}
+.app .badges img{height:48px;width:auto;display:block;border-radius:0;margin:0;box-shadow:none}.badges a{border-radius:8px}
 .btn.ghost{border:1.5px solid var(--muted);color:var(--paper)}
 .stage{position:relative;aspect-ratio:1/0.92;max-width:640px;width:100%;margin:0 auto;--x:0;--y:0}
 .stage::before{content:"";position:absolute;left:4%;right:4%;bottom:2%;height:38%;border-radius:50%;
