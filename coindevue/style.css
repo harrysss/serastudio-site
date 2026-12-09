@@ -1,0 +1,35 @@
+:root{--fond:#0B1426;--surface:#121D33;--surface-haute:#1A2742;--bordure:#27375A;--texte:#F1F4FA;
+--texte-2:#A9B4CC;--texte-3:#7A879F;--accent:#3D8BFF;--etiquette:#F4F0E8;--texte-etiquette:#1B1915;
+--maisons:#BF8418;--apparts:#9A6BE0}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--texte);
+background:var(--fond);min-height:100vh}
+main{max-width:40rem;margin:0 auto;padding:24px 20px 56px}
+a{color:var(--accent)}h1{font-size:2rem;line-height:1.15;margin:.3em 0 .2em;letter-spacing:-.01em}
+h2{font-size:1.2rem;margin:1.6em 0 .4em}p{margin:.6em 0}ul{padding-left:1.2em}li{margin:.35em 0}
+.muted{color:var(--texte-2)}.small{color:var(--texte-3);font-size:.95rem}
+nav.lang{font-size:.95rem;color:var(--texte-3)}nav.lang a,nav.lang span{margin-right:12px}
+.card{background:var(--surface);border:1px solid var(--bordure);border-radius:18px;padding:20px 22px 10px;margin:18px 0}
+.points{display:grid;gap:12px;margin:18px 0}
+.point{background:var(--surface);border:1px solid var(--bordure);border-radius:16px;padding:16px 18px}
+.point b{display:block;margin-bottom:4px}.point span{color:var(--texte-2)}
+header.app{display:flex;align-items:center;gap:14px;margin:8px 0 18px}
+header.app img{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+header.app h1{margin:0}header.app .small{margin:0}
+/* Le plan de rues : quelques lignes fines, et une étiquette crème comme sur la carte. */
+.hero{position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--bordure);
+background:linear-gradient(160deg,var(--surface-haute),var(--surface) 60%,var(--fond));padding:28px 22px;margin:18px 0}
+.hero::before{content:"";position:absolute;inset:0;opacity:.55;pointer-events:none;
+background:repeating-linear-gradient(107deg,transparent 0 62px,var(--bordure) 62px 63px),
+repeating-linear-gradient(17deg,transparent 0 95px,var(--bordure) 95px 96px),
+repeating-linear-gradient(107deg,transparent 0 141px,var(--bordure) 141px 143px)}
+.hero>*{position:relative}.hero p{font-size:1.15rem;margin:0 0 14px}
+.etiquette{display:inline-flex;align-items:center;gap:10px;background:var(--etiquette);color:var(--texte-etiquette);
+border-radius:12px;padding:8px 12px;box-shadow:0 6px 18px rgba(0,0,0,.35);font-size:.95rem;line-height:1.3}
+.etiquette i{width:4px;align-self:stretch;border-radius:2px;background:var(--apparts)}
+.etiquette b{font-size:1.05rem}.etiquette small{display:block;color:#5F5A51}
+.stores{display:flex;flex-wrap:wrap;gap:10px}.stores span{border:1px dashed var(--bordure);border-radius:12px;padding:8px 14px;color:var(--texte-2)}
+.sommaire{columns:2;column-gap:20px;font-size:.95rem}.sommaire li{break-inside:avoid}
+.shots{display:flex;gap:12px;margin:18px 0}.shots img{width:50%;height:auto;border-radius:16px;border:1px solid var(--bordure)}
+footer{text-align:center;color:var(--texte-3);font-size:.9rem;margin-top:40px}
+@media (max-width:420px){.sommaire{columns:1}h1{font-size:1.7rem}}
