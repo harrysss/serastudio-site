@@ -1,0 +1,8 @@
+:root{--cream:#FFF2D8;--wood:#D99A57;--ink:#4A2C17;--muted:#7A5A40;--red:#C9423A}
+body{background:linear-gradient(180deg,var(--cream),#F6DDB2) fixed;color:var(--ink)}
+a{color:#9C3B2E}.muted{color:var(--muted)}
+header.app{display:flex;align-items:center;gap:14px;margin:12px 0 8px}
+header.app img{width:72px;height:72px;border-radius:18px;box-shadow:0 6px 18px rgba(74,44,23,.25)}
+header.app h1{margin:0}
+.cycle{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 4px}
+.cycle span{background:#fff8ea;border:1px solid #E6C79B;border-radius:999px;padding:4px 12px;font-size:.95rem}
