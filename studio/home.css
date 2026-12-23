@@ -19,13 +19,13 @@ h1 span{display:block;color:var(--accent)}
 .stage{position:relative;aspect-ratio:1/0.92;max-width:640px;width:100%;margin:0 auto;--x:0;--y:0}
 .stage::before{content:"";position:absolute;left:4%;right:4%;bottom:2%;height:38%;border-radius:50%;
 background:radial-gradient(closest-side,rgba(255,215,106,.42),rgba(255,215,106,.12) 60%,transparent);filter:blur(18px)}
-.phone{position:absolute;top:8%;width:36%;aspect-ratio:9/19.5;margin-left:-18%;border-radius:clamp(16px,3vw,30px);
+.phone{position:absolute;top:8%;width:31%;aspect-ratio:9/19.5;margin-left:-15.5%;border-radius:clamp(16px,3vw,30px);
 border:clamp(4px,.7vw,7px) solid #070B14;background:#070B14;overflow:hidden;
 box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);
 transform:perspective(900px) rotateX(calc(var(--y)*-6deg)) rotateY(calc(var(--x)*6deg)) rotate(var(--r));
 transition:transform .24s ease-out;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.p1{left:22%;--r:-9deg;top:13%;animation-delay:.05s}.p2{left:50%;--r:0deg;z-index:2;top:3%;animation-delay:.2s}.p3{left:78%;--r:9deg;top:13%;animation-delay:.35s}
+.p1{left:17%;--r:-12deg;top:17%;animation-delay:.05s}.p2{left:39%;--r:-4deg;z-index:2;top:6%;animation-delay:.2s}.p3{left:61%;--r:4deg;z-index:2;top:6%;animation-delay:.35s}.p4{left:83%;--r:12deg;top:17%;animation-delay:.5s}
 @keyframes rise{from{opacity:0;translate:0 40px}to{opacity:1;translate:0 0}}
 section{padding:56px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;line-height:1.15;margin:0 0 28px;font-weight:800}
 .apps{display:grid;grid-template-columns:1fr;gap:20px}
