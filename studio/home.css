@@ -40,5 +40,5 @@ section{padding:56px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02
 .contact p{font-size:1.2rem;margin:0}.contact a{font-weight:700;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.95rem;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--muted)}
-@media (min-width:880px){.hero{grid-template-columns:1fr 1.05fr;padding:40px 0 80px}.apps{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:880px){.hero{grid-template-columns:1fr 1.05fr;padding:40px 0 80px}.apps{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.phone{transition:none;animation:none}}
