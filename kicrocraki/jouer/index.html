@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="./">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kicrocraki: fox, hen and viper. Each one eats the next, until one is left.">
+  <meta name="robots" content="noindex">
+  <title>Kicrocraki</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    html, body { height: 100%; margin: 0; background: #FFF2D8; overflow: hidden; }
+    #wait { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 20px; }
+    #wait img { width: 96px; height: 96px; border-radius: 22px; }
+    #wait div { width: 160px; height: 8px; border-radius: 4px; background: #F8E3C0; overflow: hidden; }
+    #wait div::after { content: ""; display: block; width: 40%; height: 100%; border-radius: 4px; background: #CB4338; animation: run 1.2s ease-in-out infinite alternate; }
+    @keyframes run { to { transform: translateX(150%); } }
+    @media (prefers-reduced-motion: reduce) { #wait div::after { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="wait"><img src="favicon.png" alt="Kicrocraki"><div></div></div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
