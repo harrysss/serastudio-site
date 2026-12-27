@@ -6,3 +6,5 @@ header.app img{width:72px;height:72px;border-radius:18px;box-shadow:0 6px 18px r
 header.app h1{margin:0}
 .cycle{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 4px}
 .cycle span{background:#fff8ea;border:1px solid #E6C79B;border-radius:999px;padding:4px 12px;font-size:.95rem}
+.play{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.play img{display:block}
+.go{background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:8px;padding:0 20px;line-height:44px}
